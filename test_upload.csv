@@ -1,0 +1,3 @@
+name,category,metal_type,face_shape_match,skin_tone_match,age_group,gender,image_url
+Test CSV Ring,Ring,Gold,Oval,Fair,18-35,Female,http://localhost:8000/static/generated/test1.jpg
+Test CSV Chain,Chains,Silver,,,18-50,Male,http://localhost:8000/static/generated/test2.jpg

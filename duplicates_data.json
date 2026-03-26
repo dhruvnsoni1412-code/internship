@@ -1,0 +1,833 @@
+{
+  "total_items": 44,
+  "duplicates": [
+    [
+      "http://localhost:8000/static/images/realistic_earrings.png",
+      [
+        {
+          "id": "7e2fc4a1-7be7-40d4-8773-a76805a1a6ce",
+          "name": "Teardrop Diamond Earrings",
+          "image_url": "http://localhost:8000/static/images/realistic_earrings.png",
+          "category_id": "8d2974de-cb84-4fb3-b14e-7a239040e253",
+          "categories": {
+            "name": "Earrings"
+          }
+        },
+        {
+          "id": "e469e86b-f1d5-43c5-8075-eb7e5d318273",
+          "name": "Rose Gold Hoop Earrings",
+          "image_url": "http://localhost:8000/static/images/realistic_earrings.png",
+          "category_id": "8d2974de-cb84-4fb3-b14e-7a239040e253",
+          "categories": {
+            "name": "Earrings"
+          }
+        }
+      ]
+    ],
+    [
+      "http://localhost:8000/static/images/earrings.jpg",
+      [
+        {
+          "id": "19dc67d1-0c68-4d94-b6d8-a0fcf8d2beb2",
+          "name": "Gold Chandelier Earrings",
+          "image_url": "http://localhost:8000/static/images/earrings.jpg",
+          "category_id": "8d2974de-cb84-4fb3-b14e-7a239040e253",
+          "categories": {
+            "name": "Earrings"
+          }
+        },
+        {
+          "id": "e994fb86-2551-4abe-bed5-0a8148757e04",
+          "name": "Emerald Drop Earrings",
+          "image_url": "http://localhost:8000/static/images/earrings.jpg",
+          "category_id": "8d2974de-cb84-4fb3-b14e-7a239040e253",
+          "categories": {
+            "name": "Earrings"
+          }
+        }
+      ]
+    ],
+    [
+      "http://localhost:8000/static/images/earrings2.jpg",
+      [
+        {
+          "id": "fbcc897b-723f-4b9c-822d-598f5fc4e109",
+          "name": "Sapphire Stud Earrings",
+          "image_url": "http://localhost:8000/static/images/earrings2.jpg",
+          "category_id": "8d2974de-cb84-4fb3-b14e-7a239040e253",
+          "categories": {
+            "name": "Earrings"
+          }
+        },
+        {
+          "id": "3822601a-955e-4cdf-9424-9e065c47a324",
+          "name": "Diamond Cluster Studs",
+          "image_url": "http://localhost:8000/static/images/earrings2.jpg",
+          "category_id": "8d2974de-cb84-4fb3-b14e-7a239040e253",
+          "categories": {
+            "name": "Earrings"
+          }
+        }
+      ]
+    ],
+    [
+      "http://localhost:8000/static/images/necklace.jpg",
+      [
+        {
+          "id": "4e02aea1-e150-454e-9aa9-9676312fe86d",
+          "name": "Silver Diamond Choker",
+          "image_url": "http://localhost:8000/static/images/necklace.jpg",
+          "category_id": "22748a8f-82e0-46a2-882c-e01f0957e738",
+          "categories": {
+            "name": "Necklace"
+          }
+        },
+        {
+          "id": "50aec0b4-619f-4eb0-96fd-835fc051e03d",
+          "name": "Platinum Emerald Collar",
+          "image_url": "http://localhost:8000/static/images/necklace.jpg",
+          "category_id": "22748a8f-82e0-46a2-882c-e01f0957e738",
+          "categories": {
+            "name": "Necklace"
+          }
+        },
+        {
+          "id": "1e60a290-bae0-473b-b2cf-ebd6929a2287",
+          "name": "Princess Cut Diamond Necklace",
+          "image_url": "http://localhost:8000/static/images/necklace.jpg",
+          "category_id": "22748a8f-82e0-46a2-882c-e01f0957e738",
+          "categories": {
+            "name": "Necklace"
+          }
+        },
+        {
+          "id": "fa76d2e5-8a28-4763-9f4d-f25b07f72fb1",
+          "name": "Royal Gold Necklace",
+          "image_url": "http://localhost:8000/static/images/necklace.jpg",
+          "category_id": "22748a8f-82e0-46a2-882c-e01f0957e738",
+          "categories": {
+            "name": "Necklace"
+          }
+        }
+      ]
+    ],
+    [
+      "http://localhost:8000/static/images/realistic_ring.png",
+      [
+        {
+          "id": "5614920f-823f-4da0-bd39-6229c7c822e6",
+          "name": "Solitaire Diamond Ring",
+          "image_url": "http://localhost:8000/static/images/realistic_ring.png",
+          "category_id": "d56d243c-bd31-4a6d-a1f1-5bf75e1d347d",
+          "categories": {
+            "name": "Ring"
+          }
+        },
+        {
+          "id": "67c5d5bd-c73d-49ad-ac89-a5384afdfeea",
+          "name": "Emerald Cut Silver Ring",
+          "image_url": "http://localhost:8000/static/images/realistic_ring.png",
+          "category_id": "d56d243c-bd31-4a6d-a1f1-5bf75e1d347d",
+          "categories": {
+            "name": "Ring"
+          }
+        }
+      ]
+    ],
+    [
+      "http://localhost:8000/static/images/ring.jpg",
+      [
+        {
+          "id": "ed758758-cc33-4d70-bcfe-85353b3a3b12",
+          "name": "Platinum Halo Ring",
+          "image_url": "http://localhost:8000/static/images/ring.jpg",
+          "category_id": "d56d243c-bd31-4a6d-a1f1-5bf75e1d347d",
+          "categories": {
+            "name": "Ring"
+          }
+        },
+        {
+          "id": "9850f4f0-62a2-48e3-81b3-0b0bd8fa98a5",
+          "name": "Ruby Vintage Gold Ring",
+          "image_url": "http://localhost:8000/static/images/ring.jpg",
+          "category_id": "d56d243c-bd31-4a6d-a1f1-5bf75e1d347d",
+          "categories": {
+            "name": "Ring"
+          }
+        }
+      ]
+    ],
+    [
+      "http://localhost:8000/static/images/ring2.jpg",
+      [
+        {
+          "id": "dc476128-c7ac-463e-a512-29b64c018e60",
+          "name": "Rose Gold Eternity Band",
+          "image_url": "http://localhost:8000/static/images/ring2.jpg",
+          "category_id": "d56d243c-bd31-4a6d-a1f1-5bf75e1d347d",
+          "categories": {
+            "name": "Ring"
+          }
+        },
+        {
+          "id": "bb4e27b4-0d2a-4612-92ca-60a08c9690f9",
+          "name": "Sapphire Engagement Ring",
+          "image_url": "http://localhost:8000/static/images/ring2.jpg",
+          "category_id": "d56d243c-bd31-4a6d-a1f1-5bf75e1d347d",
+          "categories": {
+            "name": "Ring"
+          }
+        }
+      ]
+    ],
+    [
+      "http://localhost:8000/static/images/realistic_bracelet.png",
+      [
+        {
+          "id": "d42e1851-b3d4-4d83-8f13-32d6c00d803d",
+          "name": "Heritage Gold Bangle",
+          "image_url": "http://localhost:8000/static/images/realistic_bracelet.png",
+          "category_id": "19f3f1f1-5782-4391-843b-2d31fceccd63",
+          "categories": {
+            "name": "Bracelet"
+          }
+        },
+        {
+          "id": "c3073607-61ff-4b83-8bfe-42809debf37e",
+          "name": "Silver Cuff Bracelet",
+          "image_url": "http://localhost:8000/static/images/realistic_bracelet.png",
+          "category_id": "19f3f1f1-5782-4391-843b-2d31fceccd63",
+          "categories": {
+            "name": "Bracelet"
+          }
+        }
+      ]
+    ],
+    [
+      "http://localhost:8000/static/images/bracelet.jpg",
+      [
+        {
+          "id": "41b0d1c6-9389-4996-92a9-3545ad432e60",
+          "name": "Diamond Tennis Bracelet",
+          "image_url": "http://localhost:8000/static/images/bracelet.jpg",
+          "category_id": "19f3f1f1-5782-4391-843b-2d31fceccd63",
+          "categories": {
+            "name": "Bracelet"
+          }
+        },
+        {
+          "id": "78af4b07-4e44-4c2a-aad7-4905e44982f0",
+          "name": "Emerald Link Bracelet",
+          "image_url": "http://localhost:8000/static/images/bracelet.jpg",
+          "category_id": "19f3f1f1-5782-4391-843b-2d31fceccd63",
+          "categories": {
+            "name": "Bracelet"
+          }
+        }
+      ]
+    ],
+    [
+      "http://localhost:8000/static/images/realistic_anklet.png",
+      [
+        {
+          "id": "c9c4c629-7652-46d4-a3a7-839e482d254a",
+          "name": "Crystal Charm Anklet",
+          "image_url": "http://localhost:8000/static/images/realistic_anklet.png",
+          "category_id": "85090f8e-268b-4fb6-a090-2178a16f20c7",
+          "categories": {
+            "name": "Anklet"
+          }
+        },
+        {
+          "id": "5b966ce8-d8c0-43bd-89c8-057cf1f4c769",
+          "name": "Rose Gold Layered Anklet",
+          "image_url": "http://localhost:8000/static/images/realistic_anklet.png",
+          "category_id": "85090f8e-268b-4fb6-a090-2178a16f20c7",
+          "categories": {
+            "name": "Anklet"
+          }
+        },
+        {
+          "id": "ee5552e4-b71e-4760-a642-e3004fdd619e",
+          "name": "Ruby Droplet Anklet",
+          "image_url": "http://localhost:8000/static/images/realistic_anklet.png",
+          "category_id": "85090f8e-268b-4fb6-a090-2178a16f20c7",
+          "categories": {
+            "name": "Anklet"
+          }
+        }
+      ]
+    ],
+    [
+      "http://localhost:8000/static/images/anklet.jpg",
+      [
+        {
+          "id": "90fc4b05-5fc2-406d-939a-2b5a0f526922",
+          "name": "Silver Bell Anklet",
+          "image_url": "http://localhost:8000/static/images/anklet.jpg",
+          "category_id": "85090f8e-268b-4fb6-a090-2178a16f20c7",
+          "categories": {
+            "name": "Anklet"
+          }
+        },
+        {
+          "id": "764ff7e7-0f3a-4729-a344-876dbf622f9a",
+          "name": "Platinum Diamond Payal",
+          "image_url": "http://localhost:8000/static/images/anklet.jpg",
+          "category_id": "85090f8e-268b-4fb6-a090-2178a16f20c7",
+          "categories": {
+            "name": "Anklet"
+          }
+        }
+      ]
+    ],
+    [
+      "http://localhost:8000/static/images/nosering.jpg",
+      [
+        {
+          "id": "99e90fa2-3cda-49b2-9471-5e1a717092bc",
+          "name": "Diamond Stud Nose Ring",
+          "image_url": "http://localhost:8000/static/images/nosering.jpg",
+          "category_id": "7d85865d-e4dd-4a54-8d37-be4874a508d5",
+          "categories": {
+            "name": "Nose Ring"
+          }
+        },
+        {
+          "id": "31771def-5b5b-4dca-8e73-3475c3433c0b",
+          "name": "Silver Hoop Nose Ring",
+          "image_url": "http://localhost:8000/static/images/nosering.jpg",
+          "category_id": "7d85865d-e4dd-4a54-8d37-be4874a508d5",
+          "categories": {
+            "name": "Nose Ring"
+          }
+        },
+        {
+          "id": "0eb225a9-0a45-4504-953d-156740249ee1",
+          "name": "Rose Gold Bridal Nath",
+          "image_url": "http://localhost:8000/static/images/nosering.jpg",
+          "category_id": "7d85865d-e4dd-4a54-8d37-be4874a508d5",
+          "categories": {
+            "name": "Nose Ring"
+          }
+        },
+        {
+          "id": "9633d981-4764-4eb7-93d7-57c94fa32ede",
+          "name": "Platinum Emerald Nose Pin",
+          "image_url": "http://localhost:8000/static/images/nosering.jpg",
+          "category_id": "7d85865d-e4dd-4a54-8d37-be4874a508d5",
+          "categories": {
+            "name": "Nose Ring"
+          }
+        },
+        {
+          "id": "aa4a0c95-252e-47af-8f78-b3c27088c0ee",
+          "name": "Traditional Gold Nath",
+          "image_url": "http://localhost:8000/static/images/nosering.jpg",
+          "category_id": "7d85865d-e4dd-4a54-8d37-be4874a508d5",
+          "categories": {
+            "name": "Nose Ring"
+          }
+        }
+      ]
+    ],
+    [
+      "http://localhost:8000/static/images/pendant.jpg",
+      [
+        {
+          "id": "9133d95c-4b6a-46ae-87f3-f5c1294ac639",
+          "name": "Golden Teardrop Pendant",
+          "image_url": "http://localhost:8000/static/images/pendant.jpg",
+          "category_id": "5bde6f04-246e-458d-a8fd-2adfc8a9adc3",
+          "categories": {
+            "name": "Pendant"
+          }
+        },
+        {
+          "id": "c1a8de33-3951-4337-a689-8187486bd3d0",
+          "name": "Minimalist Silver Bar",
+          "image_url": "http://localhost:8000/static/images/pendant.jpg",
+          "category_id": "5bde6f04-246e-458d-a8fd-2adfc8a9adc3",
+          "categories": {
+            "name": "Pendant"
+          }
+        },
+        {
+          "id": "a20e974e-8c32-415b-96cd-4eabf9735e1d",
+          "name": "Ruby Heart Pendant",
+          "image_url": "http://localhost:8000/static/images/pendant.jpg",
+          "category_id": "5bde6f04-246e-458d-a8fd-2adfc8a9adc3",
+          "categories": {
+            "name": "Pendant"
+          }
+        },
+        {
+          "id": "7e47107a-228b-447a-bb2d-207d9d1938f6",
+          "name": "Sapphire Drop Pendant",
+          "image_url": "http://localhost:8000/static/images/pendant.jpg",
+          "category_id": "5bde6f04-246e-458d-a8fd-2adfc8a9adc3",
+          "categories": {
+            "name": "Pendant"
+          }
+        },
+        {
+          "id": "a8315ed8-94d1-4ece-b218-8dbf4da9650f",
+          "name": "Emerald Halo Pendant",
+          "image_url": "http://localhost:8000/static/images/pendant.jpg",
+          "category_id": "5bde6f04-246e-458d-a8fd-2adfc8a9adc3",
+          "categories": {
+            "name": "Pendant"
+          }
+        }
+      ]
+    ],
+    [
+      "http://localhost:8000/static/images/wedding-set.jpg",
+      [
+        {
+          "id": "dc234503-9aa1-496f-806a-fc99f084ea3f",
+          "name": "Royal Bridal Set",
+          "image_url": "http://localhost:8000/static/images/wedding-set.jpg",
+          "category_id": "38c40e66-8050-41d7-9546-54afefbb6a42",
+          "categories": {
+            "name": "Wedding Set"
+          }
+        },
+        {
+          "id": "ad8f43ef-5b54-4056-8989-ff0d2280c8ed",
+          "name": "Temple Jewellery Set",
+          "image_url": "http://localhost:8000/static/images/wedding-set.jpg",
+          "category_id": "38c40e66-8050-41d7-9546-54afefbb6a42",
+          "categories": {
+            "name": "Wedding Set"
+          }
+        },
+        {
+          "id": "1050ac06-f9f2-484a-99ef-a95d36898325",
+          "name": "Rose Gold Contemporary Set",
+          "image_url": "http://localhost:8000/static/images/wedding-set.jpg",
+          "category_id": "38c40e66-8050-41d7-9546-54afefbb6a42",
+          "categories": {
+            "name": "Wedding Set"
+          }
+        },
+        {
+          "id": "ff0164c5-ca8c-4701-91fc-b8e0a92bb3b4",
+          "name": "Platinum Diamond Bridal Set",
+          "image_url": "http://localhost:8000/static/images/wedding-set.jpg",
+          "category_id": "38c40e66-8050-41d7-9546-54afefbb6a42",
+          "categories": {
+            "name": "Wedding Set"
+          }
+        },
+        {
+          "id": "d8f3e0fe-a886-4c44-891b-3b078f9da72a",
+          "name": "Emerald & Pearl Set",
+          "image_url": "http://localhost:8000/static/images/wedding-set.jpg",
+          "category_id": "38c40e66-8050-41d7-9546-54afefbb6a42",
+          "categories": {
+            "name": "Wedding Set"
+          }
+        }
+      ]
+    ]
+  ],
+  "all_items": [
+    {
+      "id": "7e2fc4a1-7be7-40d4-8773-a76805a1a6ce",
+      "name": "Teardrop Diamond Earrings",
+      "image_url": "http://localhost:8000/static/images/realistic_earrings.png",
+      "category_id": "8d2974de-cb84-4fb3-b14e-7a239040e253",
+      "categories": {
+        "name": "Earrings"
+      }
+    },
+    {
+      "id": "19dc67d1-0c68-4d94-b6d8-a0fcf8d2beb2",
+      "name": "Gold Chandelier Earrings",
+      "image_url": "http://localhost:8000/static/images/earrings.jpg",
+      "category_id": "8d2974de-cb84-4fb3-b14e-7a239040e253",
+      "categories": {
+        "name": "Earrings"
+      }
+    },
+    {
+      "id": "fbcc897b-723f-4b9c-822d-598f5fc4e109",
+      "name": "Sapphire Stud Earrings",
+      "image_url": "http://localhost:8000/static/images/earrings2.jpg",
+      "category_id": "8d2974de-cb84-4fb3-b14e-7a239040e253",
+      "categories": {
+        "name": "Earrings"
+      }
+    },
+    {
+      "id": "e469e86b-f1d5-43c5-8075-eb7e5d318273",
+      "name": "Rose Gold Hoop Earrings",
+      "image_url": "http://localhost:8000/static/images/realistic_earrings.png",
+      "category_id": "8d2974de-cb84-4fb3-b14e-7a239040e253",
+      "categories": {
+        "name": "Earrings"
+      }
+    },
+    {
+      "id": "e994fb86-2551-4abe-bed5-0a8148757e04",
+      "name": "Emerald Drop Earrings",
+      "image_url": "http://localhost:8000/static/images/earrings.jpg",
+      "category_id": "8d2974de-cb84-4fb3-b14e-7a239040e253",
+      "categories": {
+        "name": "Earrings"
+      }
+    },
+    {
+      "id": "3822601a-955e-4cdf-9424-9e065c47a324",
+      "name": "Diamond Cluster Studs",
+      "image_url": "http://localhost:8000/static/images/earrings2.jpg",
+      "category_id": "8d2974de-cb84-4fb3-b14e-7a239040e253",
+      "categories": {
+        "name": "Earrings"
+      }
+    },
+    {
+      "id": "4e02aea1-e150-454e-9aa9-9676312fe86d",
+      "name": "Silver Diamond Choker",
+      "image_url": "http://localhost:8000/static/images/necklace.jpg",
+      "category_id": "22748a8f-82e0-46a2-882c-e01f0957e738",
+      "categories": {
+        "name": "Necklace"
+      }
+    },
+    {
+      "id": "50aec0b4-619f-4eb0-96fd-835fc051e03d",
+      "name": "Platinum Emerald Collar",
+      "image_url": "http://localhost:8000/static/images/necklace.jpg",
+      "category_id": "22748a8f-82e0-46a2-882c-e01f0957e738",
+      "categories": {
+        "name": "Necklace"
+      }
+    },
+    {
+      "id": "7f212a8a-87ef-4db9-8b2b-7bc61868b51a",
+      "name": "Traditional Ruby Necklace",
+      "image_url": "http://localhost:8000/static/images/realistic_necklace.png",
+      "category_id": "22748a8f-82e0-46a2-882c-e01f0957e738",
+      "categories": {
+        "name": "Necklace"
+      }
+    },
+    {
+      "id": "1e60a290-bae0-473b-b2cf-ebd6929a2287",
+      "name": "Princess Cut Diamond Necklace",
+      "image_url": "http://localhost:8000/static/images/necklace.jpg",
+      "category_id": "22748a8f-82e0-46a2-882c-e01f0957e738",
+      "categories": {
+        "name": "Necklace"
+      }
+    },
+    {
+      "id": "5614920f-823f-4da0-bd39-6229c7c822e6",
+      "name": "Solitaire Diamond Ring",
+      "image_url": "http://localhost:8000/static/images/realistic_ring.png",
+      "category_id": "d56d243c-bd31-4a6d-a1f1-5bf75e1d347d",
+      "categories": {
+        "name": "Ring"
+      }
+    },
+    {
+      "id": "ed758758-cc33-4d70-bcfe-85353b3a3b12",
+      "name": "Platinum Halo Ring",
+      "image_url": "http://localhost:8000/static/images/ring.jpg",
+      "category_id": "d56d243c-bd31-4a6d-a1f1-5bf75e1d347d",
+      "categories": {
+        "name": "Ring"
+      }
+    },
+    {
+      "id": "dc476128-c7ac-463e-a512-29b64c018e60",
+      "name": "Rose Gold Eternity Band",
+      "image_url": "http://localhost:8000/static/images/ring2.jpg",
+      "category_id": "d56d243c-bd31-4a6d-a1f1-5bf75e1d347d",
+      "categories": {
+        "name": "Ring"
+      }
+    },
+    {
+      "id": "fa76d2e5-8a28-4763-9f4d-f25b07f72fb1",
+      "name": "Royal Gold Necklace",
+      "image_url": "http://localhost:8000/static/images/necklace.jpg",
+      "category_id": "22748a8f-82e0-46a2-882c-e01f0957e738",
+      "categories": {
+        "name": "Necklace"
+      }
+    },
+    {
+      "id": "fc2ea6d7-8b65-4904-91d7-f5d0586b9660",
+      "name": "Rose Gold Layered Chain",
+      "image_url": "http://localhost:8000/static/images/hero-jewelry.jpg",
+      "category_id": "22748a8f-82e0-46a2-882c-e01f0957e738",
+      "categories": {
+        "name": "Necklace"
+      }
+    },
+    {
+      "id": "67c5d5bd-c73d-49ad-ac89-a5384afdfeea",
+      "name": "Emerald Cut Silver Ring",
+      "image_url": "http://localhost:8000/static/images/realistic_ring.png",
+      "category_id": "d56d243c-bd31-4a6d-a1f1-5bf75e1d347d",
+      "categories": {
+        "name": "Ring"
+      }
+    },
+    {
+      "id": "9850f4f0-62a2-48e3-81b3-0b0bd8fa98a5",
+      "name": "Ruby Vintage Gold Ring",
+      "image_url": "http://localhost:8000/static/images/ring.jpg",
+      "category_id": "d56d243c-bd31-4a6d-a1f1-5bf75e1d347d",
+      "categories": {
+        "name": "Ring"
+      }
+    },
+    {
+      "id": "bb4e27b4-0d2a-4612-92ca-60a08c9690f9",
+      "name": "Sapphire Engagement Ring",
+      "image_url": "http://localhost:8000/static/images/ring2.jpg",
+      "category_id": "d56d243c-bd31-4a6d-a1f1-5bf75e1d347d",
+      "categories": {
+        "name": "Ring"
+      }
+    },
+    {
+      "id": "d42e1851-b3d4-4d83-8f13-32d6c00d803d",
+      "name": "Heritage Gold Bangle",
+      "image_url": "http://localhost:8000/static/images/realistic_bracelet.png",
+      "category_id": "19f3f1f1-5782-4391-843b-2d31fceccd63",
+      "categories": {
+        "name": "Bracelet"
+      }
+    },
+    {
+      "id": "41b0d1c6-9389-4996-92a9-3545ad432e60",
+      "name": "Diamond Tennis Bracelet",
+      "image_url": "http://localhost:8000/static/images/bracelet.jpg",
+      "category_id": "19f3f1f1-5782-4391-843b-2d31fceccd63",
+      "categories": {
+        "name": "Bracelet"
+      }
+    },
+    {
+      "id": "2f93ca83-cc53-4c05-9a01-6209bfdfd937",
+      "name": "Rose Gold Charm Bracelet",
+      "image_url": "http://localhost:8000/static/images/bracelet2.jpg",
+      "category_id": "19f3f1f1-5782-4391-843b-2d31fceccd63",
+      "categories": {
+        "name": "Bracelet"
+      }
+    },
+    {
+      "id": "c3073607-61ff-4b83-8bfe-42809debf37e",
+      "name": "Silver Cuff Bracelet",
+      "image_url": "http://localhost:8000/static/images/realistic_bracelet.png",
+      "category_id": "19f3f1f1-5782-4391-843b-2d31fceccd63",
+      "categories": {
+        "name": "Bracelet"
+      }
+    },
+    {
+      "id": "113d96b3-146d-45ac-9d6f-35e14fa92199",
+      "name": "Ruby Inlaid Bangle",
+      "image_url": "http://localhost:8000/static/images/bangle.jpg",
+      "category_id": "19f3f1f1-5782-4391-843b-2d31fceccd63",
+      "categories": {
+        "name": "Bracelet"
+      }
+    },
+    {
+      "id": "78af4b07-4e44-4c2a-aad7-4905e44982f0",
+      "name": "Emerald Link Bracelet",
+      "image_url": "http://localhost:8000/static/images/bracelet.jpg",
+      "category_id": "19f3f1f1-5782-4391-843b-2d31fceccd63",
+      "categories": {
+        "name": "Bracelet"
+      }
+    },
+    {
+      "id": "c9c4c629-7652-46d4-a3a7-839e482d254a",
+      "name": "Crystal Charm Anklet",
+      "image_url": "http://localhost:8000/static/images/realistic_anklet.png",
+      "category_id": "85090f8e-268b-4fb6-a090-2178a16f20c7",
+      "categories": {
+        "name": "Anklet"
+      }
+    },
+    {
+      "id": "90fc4b05-5fc2-406d-939a-2b5a0f526922",
+      "name": "Silver Bell Anklet",
+      "image_url": "http://localhost:8000/static/images/anklet.jpg",
+      "category_id": "85090f8e-268b-4fb6-a090-2178a16f20c7",
+      "categories": {
+        "name": "Anklet"
+      }
+    },
+    {
+      "id": "5b966ce8-d8c0-43bd-89c8-057cf1f4c769",
+      "name": "Rose Gold Layered Anklet",
+      "image_url": "http://localhost:8000/static/images/realistic_anklet.png",
+      "category_id": "85090f8e-268b-4fb6-a090-2178a16f20c7",
+      "categories": {
+        "name": "Anklet"
+      }
+    },
+    {
+      "id": "764ff7e7-0f3a-4729-a344-876dbf622f9a",
+      "name": "Platinum Diamond Payal",
+      "image_url": "http://localhost:8000/static/images/anklet.jpg",
+      "category_id": "85090f8e-268b-4fb6-a090-2178a16f20c7",
+      "categories": {
+        "name": "Anklet"
+      }
+    },
+    {
+      "id": "ee5552e4-b71e-4760-a642-e3004fdd619e",
+      "name": "Ruby Droplet Anklet",
+      "image_url": "http://localhost:8000/static/images/realistic_anklet.png",
+      "category_id": "85090f8e-268b-4fb6-a090-2178a16f20c7",
+      "categories": {
+        "name": "Anklet"
+      }
+    },
+    {
+      "id": "99e90fa2-3cda-49b2-9471-5e1a717092bc",
+      "name": "Diamond Stud Nose Ring",
+      "image_url": "http://localhost:8000/static/images/nosering.jpg",
+      "category_id": "7d85865d-e4dd-4a54-8d37-be4874a508d5",
+      "categories": {
+        "name": "Nose Ring"
+      }
+    },
+    {
+      "id": "31771def-5b5b-4dca-8e73-3475c3433c0b",
+      "name": "Silver Hoop Nose Ring",
+      "image_url": "http://localhost:8000/static/images/nosering.jpg",
+      "category_id": "7d85865d-e4dd-4a54-8d37-be4874a508d5",
+      "categories": {
+        "name": "Nose Ring"
+      }
+    },
+    {
+      "id": "0eb225a9-0a45-4504-953d-156740249ee1",
+      "name": "Rose Gold Bridal Nath",
+      "image_url": "http://localhost:8000/static/images/nosering.jpg",
+      "category_id": "7d85865d-e4dd-4a54-8d37-be4874a508d5",
+      "categories": {
+        "name": "Nose Ring"
+      }
+    },
+    {
+      "id": "9633d981-4764-4eb7-93d7-57c94fa32ede",
+      "name": "Platinum Emerald Nose Pin",
+      "image_url": "http://localhost:8000/static/images/nosering.jpg",
+      "category_id": "7d85865d-e4dd-4a54-8d37-be4874a508d5",
+      "categories": {
+        "name": "Nose Ring"
+      }
+    },
+    {
+      "id": "aa4a0c95-252e-47af-8f78-b3c27088c0ee",
+      "name": "Traditional Gold Nath",
+      "image_url": "http://localhost:8000/static/images/nosering.jpg",
+      "category_id": "7d85865d-e4dd-4a54-8d37-be4874a508d5",
+      "categories": {
+        "name": "Nose Ring"
+      }
+    },
+    {
+      "id": "9133d95c-4b6a-46ae-87f3-f5c1294ac639",
+      "name": "Golden Teardrop Pendant",
+      "image_url": "http://localhost:8000/static/images/pendant.jpg",
+      "category_id": "5bde6f04-246e-458d-a8fd-2adfc8a9adc3",
+      "categories": {
+        "name": "Pendant"
+      }
+    },
+    {
+      "id": "c1a8de33-3951-4337-a689-8187486bd3d0",
+      "name": "Minimalist Silver Bar",
+      "image_url": "http://localhost:8000/static/images/pendant.jpg",
+      "category_id": "5bde6f04-246e-458d-a8fd-2adfc8a9adc3",
+      "categories": {
+        "name": "Pendant"
+      }
+    },
+    {
+      "id": "a20e974e-8c32-415b-96cd-4eabf9735e1d",
+      "name": "Ruby Heart Pendant",
+      "image_url": "http://localhost:8000/static/images/pendant.jpg",
+      "category_id": "5bde6f04-246e-458d-a8fd-2adfc8a9adc3",
+      "categories": {
+        "name": "Pendant"
+      }
+    },
+    {
+      "id": "dc234503-9aa1-496f-806a-fc99f084ea3f",
+      "name": "Royal Bridal Set",
+      "image_url": "http://localhost:8000/static/images/wedding-set.jpg",
+      "category_id": "38c40e66-8050-41d7-9546-54afefbb6a42",
+      "categories": {
+        "name": "Wedding Set"
+      }
+    },
+    {
+      "id": "ad8f43ef-5b54-4056-8989-ff0d2280c8ed",
+      "name": "Temple Jewellery Set",
+      "image_url": "http://localhost:8000/static/images/wedding-set.jpg",
+      "category_id": "38c40e66-8050-41d7-9546-54afefbb6a42",
+      "categories": {
+        "name": "Wedding Set"
+      }
+    },
+    {
+      "id": "1050ac06-f9f2-484a-99ef-a95d36898325",
+      "name": "Rose Gold Contemporary Set",
+      "image_url": "http://localhost:8000/static/images/wedding-set.jpg",
+      "category_id": "38c40e66-8050-41d7-9546-54afefbb6a42",
+      "categories": {
+        "name": "Wedding Set"
+      }
+    },
+    {
+      "id": "7e47107a-228b-447a-bb2d-207d9d1938f6",
+      "name": "Sapphire Drop Pendant",
+      "image_url": "http://localhost:8000/static/images/pendant.jpg",
+      "category_id": "5bde6f04-246e-458d-a8fd-2adfc8a9adc3",
+      "categories": {
+        "name": "Pendant"
+      }
+    },
+    {
+      "id": "ff0164c5-ca8c-4701-91fc-b8e0a92bb3b4",
+      "name": "Platinum Diamond Bridal Set",
+      "image_url": "http://localhost:8000/static/images/wedding-set.jpg",
+      "category_id": "38c40e66-8050-41d7-9546-54afefbb6a42",
+      "categories": {
+        "name": "Wedding Set"
+      }
+    },
+    {
+      "id": "a8315ed8-94d1-4ece-b218-8dbf4da9650f",
+      "name": "Emerald Halo Pendant",
+      "image_url": "http://localhost:8000/static/images/pendant.jpg",
+      "category_id": "5bde6f04-246e-458d-a8fd-2adfc8a9adc3",
+      "categories": {
+        "name": "Pendant"
+      }
+    },
+    {
+      "id": "d8f3e0fe-a886-4c44-891b-3b078f9da72a",
+      "name": "Emerald & Pearl Set",
+      "image_url": "http://localhost:8000/static/images/wedding-set.jpg",
+      "category_id": "38c40e66-8050-41d7-9546-54afefbb6a42",
+      "categories": {
+        "name": "Wedding Set"
+      }
+    }
+  ]
+}

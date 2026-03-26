@@ -1,0 +1,55 @@
+2026-03-16 13:45:46,942 - service.prediction_service - ERROR - Error decoding image: Could not decode image
+2026-03-17 15:53:09,921 - dao.jewellery_dao - ERROR - JewelleryDAO.get_featured failed: [WinError 10060] A connection attempt failed because the connected party did not properly respond after a period of time, or established connection failed because connected host has failed to respond
+2026-03-17 15:53:09,921 - dao.jewellery_dao - ERROR - JewelleryDAO.get_featured failed: [WinError 10060] A connection attempt failed because the connected party did not properly respond after a period of time, or established connection failed because connected host has failed to respond
+2026-03-18 10:28:15,828 - dao.jewellery_dao - ERROR - JewelleryDAO.get_all failed: [WinError 10054] An existing connection was forcibly closed by the remote host
+2026-03-18 10:28:15,828 - dao.jewellery_dao - ERROR - JewelleryDAO.get_all failed: [WinError 10054] An existing connection was forcibly closed by the remote host
+2026-03-18 10:28:15,847 - service.prediction_service - ERROR - Error fetching real recommendations: [WinError 10054] An existing connection was forcibly closed by the remote host
+2026-03-18 10:28:15,847 - service.prediction_service - ERROR - Error fetching real recommendations: [WinError 10054] An existing connection was forcibly closed by the remote host
+2026-03-23 10:23:27,879 - service.prediction_service - ERROR - Error decoding image: Could not decode image
+2026-03-23 10:23:27,879 - service.prediction_service - ERROR - Error decoding image: Could not decode image
+2026-03-23 10:32:15,154 - service.prediction_service - ERROR - Error decoding image: Could not decode image
+2026-03-23 10:32:15,154 - service.prediction_service - ERROR - Error decoding image: Could not decode image
+2026-03-23 10:32:46,962 - service.prediction_service - ERROR - Error decoding image: Could not decode image
+2026-03-23 10:32:46,962 - service.prediction_service - ERROR - Error decoding image: Could not decode image
+2026-03-23 10:33:41,367 - service.prediction_service - ERROR - Error decoding image: Could not decode image
+2026-03-23 10:33:41,367 - service.prediction_service - ERROR - Error decoding image: Could not decode image
+2026-03-23 10:36:01,462 - service.prediction_service - ERROR - Error decoding image: Could not decode image
+2026-03-23 10:36:01,462 - service.prediction_service - ERROR - Error decoding image: Could not decode image
+2026-03-23 10:38:15,631 - service.prediction_service - ERROR - Error decoding image: Could not decode image
+2026-03-23 10:38:15,631 - service.prediction_service - ERROR - Error decoding image: Could not decode image
+2026-03-23 10:40:27,908 - service.prediction_service - ERROR - Error decoding image: Could not decode image
+2026-03-23 10:40:27,908 - service.prediction_service - ERROR - Error decoding image: Could not decode image
+2026-03-23 10:41:00,106 - service.prediction_service - ERROR - Error decoding image: Could not decode image
+2026-03-23 10:41:00,106 - service.prediction_service - ERROR - Error decoding image: Could not decode image
+2026-03-23 10:42:34,230 - service.prediction_service - ERROR - Error decoding image: Could not decode image
+2026-03-23 10:42:34,230 - service.prediction_service - ERROR - Error decoding image: Could not decode image
+2026-03-23 10:45:07,909 - api.prediction_controller - ERROR - Unexpected error in analyze_face: 418: I am a teapot-sanity check
+2026-03-23 10:45:07,909 - api.prediction_controller - ERROR - Unexpected error in analyze_face: 418: I am a teapot-sanity check
+2026-03-23 10:46:04,912 - service.prediction_service - ERROR - DEBUG: Decoding image. Base64 length: 8
+2026-03-23 10:46:04,912 - service.prediction_service - ERROR - DEBUG: Decoding image. Base64 length: 8
+2026-03-23 10:46:04,914 - service.prediction_service - ERROR - DEBUG: Base64 start: SGVsbG8=...
+2026-03-23 10:46:04,914 - service.prediction_service - ERROR - DEBUG: Base64 start: SGVsbG8=...
+2026-03-23 10:46:04,923 - service.prediction_service - ERROR - cv2.imdecode returned None
+2026-03-23 10:46:04,923 - service.prediction_service - ERROR - cv2.imdecode returned None
+2026-03-23 10:46:04,923 - service.prediction_service - ERROR - Error decoding image: Could not decode image
+2026-03-23 10:46:04,923 - service.prediction_service - ERROR - Error decoding image: Could not decode image
+2026-03-23 10:51:42,092 - service.prediction_service - ERROR - DEBUG: Decoding image. Base64 length: 60540
+2026-03-23 10:51:42,092 - service.prediction_service - ERROR - DEBUG: Decoding image. Base64 length: 60540
+2026-03-23 10:51:42,097 - service.prediction_service - ERROR - DEBUG: Base64 start: /9j/4AAQSkZJRgABAQAAAQABAAD/2wBDAAgGBgcGBQgHBwcJCQ...
+2026-03-23 10:51:42,097 - service.prediction_service - ERROR - DEBUG: Base64 start: /9j/4AAQSkZJRgABAQAAAQABAAD/2wBDAAgGBgcGBQgHBwcJCQ...
+2026-03-23 11:32:30,369 - service.prediction_service - ERROR - cv2.imdecode failed to decode image
+2026-03-23 11:32:30,369 - service.prediction_service - ERROR - cv2.imdecode failed to decode image
+2026-03-23 11:32:30,388 - service.prediction_service - ERROR - Error decoding image: Could not decode image data. Please ensure the file is a valid image (JPG, PNG, or WebP).
+2026-03-23 11:32:30,388 - service.prediction_service - ERROR - Error decoding image: Could not decode image data. Please ensure the file is a valid image (JPG, PNG, or WebP).
+2026-03-23 11:33:02,960 - service.prediction_service - ERROR - cv2.imdecode failed to decode image
+2026-03-23 11:33:02,960 - service.prediction_service - ERROR - cv2.imdecode failed to decode image
+2026-03-23 11:33:02,964 - service.prediction_service - ERROR - Error decoding image: Could not decode image data. Please ensure the file is a valid image (JPG, PNG, or WebP).
+2026-03-23 11:33:02,964 - service.prediction_service - ERROR - Error decoding image: Could not decode image data. Please ensure the file is a valid image (JPG, PNG, or WebP).
+2026-03-23 11:33:42,129 - service.prediction_service - ERROR - cv2.imdecode failed to decode image
+2026-03-23 11:33:42,129 - service.prediction_service - ERROR - cv2.imdecode failed to decode image
+2026-03-23 11:33:42,131 - service.prediction_service - ERROR - Error decoding image: Could not decode image data. Please ensure the file is a valid image (JPG, PNG, or WebP).
+2026-03-23 11:33:42,131 - service.prediction_service - ERROR - Error decoding image: Could not decode image data. Please ensure the file is a valid image (JPG, PNG, or WebP).
+2026-03-23 11:33:45,704 - service.prediction_service - ERROR - cv2.imdecode failed to decode image
+2026-03-23 11:33:45,704 - service.prediction_service - ERROR - cv2.imdecode failed to decode image
+2026-03-23 11:33:45,707 - service.prediction_service - ERROR - Error decoding image: Could not decode image data. Please ensure the file is a valid image (JPG, PNG, or WebP).
+2026-03-23 11:33:45,707 - service.prediction_service - ERROR - Error decoding image: Could not decode image data. Please ensure the file is a valid image (JPG, PNG, or WebP).
